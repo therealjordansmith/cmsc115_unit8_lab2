@@ -40,7 +40,29 @@ Commit message:
 - Iteration 2: largest value implementation
 
 ## Iteration 3
-Pending.
+
+Prompt: Modify the method so that if the array is empty, it returns Integer.MIN_VALUE.
+
+Final behavior:
+- An empty array returns Integer.MIN_VALUE. A nonempty array returns its largest integer, including when all values are negative or there is only one value.
+- IntelliJ JUnit run: all 4 tests passed (testBasicArray, testNegativeNumbers, testSingleValue, and testEmptyArray), with exit code 0. The supplied test file was not edited.
+
+What was fixed:
+- A length check now runs before accessing values[0], preventing the empty-array exception and returning the required value.
+
+What you learned:
+- A complete requirement needs to describe special cases. Starting the maximum at the first element handles negative values, but requires checking for an empty array first.
+
+Commit message:
+- Iteration 3: final version passing all tests
 
 ## Final Reflection
-Pending.
+
+How did AI responses change across prompts?
+- The vague first prompt left the operation undefined, so the initial implementation used an explicitly stated sum assumption. The second prompt specified a maximum, and the third added the empty-array rule. Each added detail narrowed the expected behavior.
+
+How did testing affect your changes?
+- The test results progressed from 1 of 4 passing, to 3 of 4, to 4 of 4. The first failures showed that the operation was wrong. The remaining exception identified the missing empty-array case. Testing the negative and single-value arrays also helped check the loop initialization.
+
+What did version control help you understand?
+- The initial starter commit and three iteration commits show exactly how the method and explanation changed. Keeping each tested version makes it easier to connect a code change with its result, compare approaches, or return to an earlier version. The original starter history was preserved before these four lab commits.
