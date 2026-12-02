@@ -24,7 +24,20 @@ Commit message:
 - Iteration 1: AI-generated implementation
 
 ## Iteration 2
-Pending.
+
+Prompt: Write a Java method that returns the largest integer in an array.
+
+What changed:
+- The method starts largest at values[0], then checks each remaining element and replaces largest when a greater value is found.
+
+What improved:
+- IntelliJ JUnit run: 3 passed, 1 failed. testBasicArray, testNegativeNumbers, and testSingleValue passed. Starting with an actual array element also works when every number is negative.
+
+What still failed and why:
+- testEmptyArray failed with ArrayIndexOutOfBoundsException because values[0] does not exist in an empty array. The prompt still did not specify the empty-array result.
+
+Commit message:
+- Iteration 2: largest value implementation
 
 ## Iteration 3
 Pending.
